@@ -144,7 +144,7 @@
 │   │   ├── TeamPage
 │   │   ├── UsersPage
 │   │   ├── react-hook-form-Filed
-│   │   └── ui                  공통적이게 사용하는 UI
+│   │   └── ui                  공통적으로 사용하는 UI
 │   ├── context                 UseContent Hook
 │   │   ├── AuthContextProvider.jsx
 │   │   ├── BottomMenu.jsx
