@@ -1,5 +1,3 @@
-## URL 명세
-
 URL | 설명 | GET | POST | PUT | PATCH | DEL | Auth | Permit
 |---|---|---|---|---|---|---|---|---|
 / | Index | ✔️​ |   |   |   |   |   |  
