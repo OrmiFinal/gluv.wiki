@@ -10,9 +10,9 @@ URL | 설명 | GET | POST | PUT | PATCH | DEL | Auth | Permit
 /token/refresh/ | 토큰 갱신 |   | ✔️​ |   |   |  | ✔️​ | ✔️ ​
 /token/verify/ | 토큰 검증 |   | ​✔️ |   |   |   |   |  
 /book/recent/ | 최신 도서 정보 조회 | ✔️​ |   |   |   |   |   |  
-/notification/ | 알림 목록 조회 | ​✔️ |   |   |   |   | ✔️​ |  
-/notification/read/ | 알림 읽음 처리 |   |   |   | ✔️​ |   | ✔️​ |  
-/notification/unread/ | 미확인 알림 조회 | ✔️​ |   |   |   |   | ✔️​ |  
+/notifications/ | 알림 목록 조회 | ​✔️ |   |   |   |   | ✔️​ |  
+/notifications/read/ | 알림 읽음 처리 |   |   |   | ✔️​ |   | ✔️​ |  
+/notifications/unread/ | 미확인 알림 조회 | ✔️​ |   |   |   |   | ✔️​ |  
 /posts/ | 게시글 생성 |   | ​✔️ |   |   |   | ​✔️ |  
 /posts/ | 게시글 목록 조회 | ✔️​ |   |   |   |   |   |  
 /posts/notices/ | 공지사항 목록 조회 | ✔️​ |   |   |   |   |   |  
