@@ -6,7 +6,7 @@
  - [Frontend Repository](https://github.com/OrmiFinal/gluv-FE)
  - [Project Readme](https://github.com/OrmiFinal/gluv/blob/development/README.md)
 
-Wki의 각 페이지의 내용은 다음과 같습니다.
+## Page 설명
 
 ### [1차 API 및 URL 명세]
 기획을 하면서 작성한 URL과 API 설계입니다.  
