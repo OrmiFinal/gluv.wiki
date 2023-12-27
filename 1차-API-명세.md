@@ -154,13 +154,11 @@ Independent | Book | Book
         
         ```json
         {
-        	// 선택적으로 전달된 필드만 업데이트
         	"password" : "PASSWORD",
         	"region" : "서울시",
         	"profile_image" : "NICK_NAME"
         	"profile_image" : "PROFILE_URL",
         	"profile_content" : "PROFILE_BIO",
-        	// 모델에 modified_at가 추가로 필요할 것으로 생각됨.
         }
         ```
         
@@ -170,12 +168,6 @@ Independent | Book | Book
         {
         	"status" : "성공 코드",
         	"message" : "메시지",
-          
-          // 변경된 프로필 정보도 같이 전달할지 결정해야함.
-        	// "nickname" : "닉네임",
-        	// "region" : "서울시",
-        	// "profile_image" : "PROFILE_URL",
-        	// "profile_content" : "PROFILE_BIO",
         }
         ```
         
@@ -381,7 +373,7 @@ Independent | Book | Book
         				"views_count" : "VIEW_COUNT",
         				"created_at" : "Sat May 19 11:14:27 2018",
         				"updated_at" : "Sat May 19 11:14:27 2018",
-        				// "likes" : "LIKE_COUNT"
+        				"likes" : "LIKE_COUNT"
         			},{
         				"id" : "POST_ID",
         				"title" : "POST_TITLE",
@@ -390,7 +382,7 @@ Independent | Book | Book
         				"views_count" : "VIEW_COUNT",
         				"created_at" : "Sat May 19 11:14:27 2018",
         				"updated_at" : "Sat May 19 11:14:27 2018",
-        				// "likes" : "LIKE_COUNT"
+        				"likes" : "LIKE_COUNT"
         			} // ....
         		]
         	}
@@ -421,7 +413,7 @@ Independent | Book | Book
     				"views_count" : "VIEW_COUNT",
     				"created_at" : "Sat May 19 11:14:27 2018",
     				"updated_at" : "Sat May 19 11:14:27 2018",
-    				// "likes" : "LIKE_COUNT"
+    				"likes" : "LIKE_COUNT"
     			},{
     				"id" : "POST_ID",
     				"title" : "POST_TITLE",
@@ -430,7 +422,7 @@ Independent | Book | Book
     				"views_count" : "VIEW_COUNT",
     				"created_at" : "Sat May 19 11:14:27 2018",
     				"updated_at" : "Sat May 19 11:14:27 2018",
-    				// "likes" : "LIKE_COUNT"
+    				"likes" : "LIKE_COUNT"
     			} // ...
     		]
     	}
@@ -454,7 +446,7 @@ Independent | Book | Book
         				"views_count" : "VIEW_COUNT",
         				"created_at" : "Sat May 19 11:14:27 2018",
         				"updated_at" : "Sat May 19 11:14:27 2018",
-        				// "likes" : "LIKE_COUNT"
+        				"likes" : "LIKE_COUNT"
         			},{
         				"id" : "POST_ID",
         				"title" : "POST_TITLE",
@@ -463,7 +455,7 @@ Independent | Book | Book
         				"views_count" : "VIEW_COUNT",
         				"created_at" : "Sat May 19 11:14:27 2018",
         				"updated_at" : "Sat May 19 11:14:27 2018",
-        				// "likes" : "LIKE_COUNT"
+        				"likes" : "LIKE_COUNT"
         			} // ...
         		]
         	}
@@ -509,7 +501,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 글 쓰기 가능**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -519,7 +510,7 @@ Independent | Book | Book
         ```json
         {
         		"title" : "POST_TITLE",
-        		// "user_id" : "USER_ID",
+        		"user_id" : "USER_ID",
         		"category" : "CATEGORY",
         		**"content" : "POST_CONTENT",**
         }
@@ -552,7 +543,6 @@ Independent | Book | Book
         
         ```json
         {
-        	// 선택적으로 전달된 필드만 업데이트
         	"title" : "POST_TITLE",
         	"content" : "POST_CONTENT", 
         }
@@ -648,7 +638,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 모집 글 쓰기 가능**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -656,8 +645,6 @@ Independent | Book | Book
     - Request Body
         
         ```json
-        // 모집 글 생성과 팀 생성을 동시에 하려면
-        // Recruit와 Team Model 필드를 동시에 사용해야함
         {
         		"title" : "RECRUIT_TITLE",
         		"content" : "RECRUIT_CONTENT",
@@ -665,7 +652,7 @@ Independent | Book | Book
         		"category" : "CATEGORY",
         		"leader_id" : "USER_ID",
         		"max_attendance" : 5,
-        		// region
+        		region
         		// 일정 모델 관련 옵션 파라미터
         		"frequency" : "frequency"
         		"week": "week",
@@ -700,7 +687,6 @@ Independent | Book | Book
         
         ```json
         {
-        	// 선택적으로 전달된 필드만 업데이트
         	"title" : "RECRUIT_TITLE",
         	"content" : "RECRUIT_CONTENT",
         }
@@ -855,7 +841,6 @@ Independent | Book | Book
         
         ```json
         {
-        	// 선택적으로 전달된 필드만 업데이트
         	"name" : "팀명", // 팀명 변경
         	"category" : "카테고리", // 카테고리 변경
         	"is_closed" : true, // 임의로 모집 여부 변경, 현재 인원이 최대 인원 이상인 경우 변경 불가
@@ -950,7 +935,6 @@ Independent | Book | Book
         
         ```json
         {
-        	// 선택적으로 전달된 필드만 업데이트
         	"id" : "팀 ID", // 팀 ID 변경
         }
         ```
@@ -1051,7 +1035,6 @@ Independent | Book | Book
         
         ```json
         {
-        	// 선택적으로 전달된 필드만 업데이트
         	"frequency" : "주기 변경",
         	"day" : "",
         	"week" : "",
@@ -1082,7 +1065,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 모집 글 쓰기 가능**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -1117,7 +1099,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 모집 글 쓰기 가능**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -1149,7 +1130,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 모집 글 쓰기 가능**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -1197,7 +1177,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 모집 글 쓰기 가능**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -1230,7 +1209,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 가능**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -1256,7 +1234,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 모집 글 쓰기 가능**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -1292,10 +1269,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 채팅방 입장 가능
-        	// 웹소켓 인증 구현 해야함
-        	// 1. Connect 시 JWT 토큰 인증
-        	// 2. 연결 후 특정 시간 이내에 인증 절차 진행**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -1303,8 +1276,6 @@ Independent | Book | Book
     - Response
         
         ```json
-        // WS DATA Stream
-        // 임의 예시
         {
         	"
         		"last_messages" : [{
@@ -1331,7 +1302,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 모집 글 쓰기 가능**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -1359,10 +1329,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 채팅방 입장 가능
-        	// 웹소켓 인증 구현 해야함
-        	// 1. Connect 시 JWT 토큰 인증
-        	// 2. 연결 후 특정 시간 이내에 인증 절차 진행**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -1370,8 +1336,6 @@ Independent | Book | Book
     - Response
         
         ```json
-        // WS DATA Stream
-        // 임의 예시
         {
         	"
         		"last_messages" : [{
@@ -1398,7 +1362,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 모집 글 쓰기 가능**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
@@ -1442,7 +1405,6 @@ Independent | Book | Book
         
         ```json
         {
-        	**// 로그인 된 사용자만 모집 글 쓰기 가능**
         	**"Authorization" : "Bearer JWT_ACCESS_TOKEN"** 
         }
         ```
