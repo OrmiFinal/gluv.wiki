@@ -1,18 +1,16 @@
-# 수정중입니다.
-
-# 북
-## 북 신간 정보
+# Book
+## 신간 정보
 <p align="center">
   <img width="1000" alt="신간 정보" src="https://github.com/OrmiFinal/gluv/assets/92924243/cb4b9aac-8be6-4f49-9941-8d4cb00c642c">
 
-# 채팅
+# Chatroom
 ## 채팅방 조회
 <p align="center">
-  <img width="1000" alt="임장 가능한 채팅방 조회" src="https://github.com/OrmiFinal/gluv/assets/92924243/ff40f9ae-1ba9-41e2-a647-8937cfd99a70">
+  <img width="1000" alt="입장 가능한 채팅방 조회" src="https://github.com/OrmiFinal/gluv/assets/92924243/ff40f9ae-1ba9-41e2-a647-8937cfd99a70">
 </p>
 
-# 댓글
-## 댁글 목록 조회
+# Comment
+## 댓글 목록 조회
 <br>
 <p align="center">
 <img width="1000" alt="댓글 목록 조회" src="https://github.com/OrmiFinal/gluv/assets/92924243/78376cd3-1d72-49a1-aa7b-955374341b4b">
