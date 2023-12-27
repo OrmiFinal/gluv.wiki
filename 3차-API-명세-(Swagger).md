@@ -17,7 +17,7 @@
 </p>
 <br>
 
-## 댓글 생성 ??? api_v1_comments_retrieve
+## 댓글 생성
 <p align="center">
   <img width="500" alt="댓글 생성" src="https://github.com/OrmiFinal/gluv/assets/92924243/d16bacd9-047e-4398-bbd3-c07e55845c93">
   <br>
@@ -27,7 +27,7 @@
   <br>
 </p>
 
-## 상세 댓글 검색 ???api_v1_comments_retrieve
+## 댓글 상세 조회
 <p align="center">
 <img width="1000" alt="상세 댓글 검색" src="https://github.com/OrmiFinal/gluv/assets/92924243/65561d14-737a-4dc7-8e8b-76f545d733d8">
 </p>
@@ -40,14 +40,8 @@
 <img width="426" alt="댓글 수정 반환" src="https://github.com/OrmiFinal/gluv/assets/92924243/fc9b2bf1-2f20-4898-b594-2cb3215f684a"> <br>
 </p>
 
-## 댓글 수정
-<p align="center">
-<img width="500" alt="댓글 수정" src="https://github.com/OrmiFinal/gluv/assets/92924243/6f7a3a79-d0fc-4758-b99f-f0527944d3e8"> <br>
-<img width="442" alt="댓글 수정 반환" src="https://github.com/OrmiFinal/gluv/assets/92924243/795379e9-32cd-4b09-bae5-d88dbe59a151"> <br>
-<img width="426" alt="댓글 수정 반환" src="https://github.com/OrmiFinal/gluv/assets/92924243/fc9b2bf1-2f20-4898-b594-2cb3215f684a"> <br>
-</p> 
 
-## 댓글 일부 수정 ??? api_v1_comments_partial_update
+## 댓글 일부 수정
 <p align="center">
 <img width="618" alt="댓글 수정" src="https://github.com/OrmiFinal/gluv/assets/92924243/5557265c-ba29-46a7-8fef-bd964f81cb19"> <br>
 <img width="440" alt="댓글 수정 반한" src="https://github.com/OrmiFinal/gluv/assets/92924243/55cd3dce-f4c2-41b6-aa81-2cfd21aaa342"> <br>
@@ -59,16 +53,16 @@
 <img width="1125" alt="댓글 삭제" src="https://github.com/OrmiFinal/gluv/assets/92924243/5cf63f18-7946-4240-98a4-3f3584789da0">
 </p>
 
-# 좋아요
+# Like
 
-## 좋아요 여부 화인
+## 좋아요 여부 확인
 <p align="center">
-<img width="1128" alt="좋아요 확인" src="https://github.com/OrmiFinal/gluv/assets/92924243/9944467a-a5cc-4e2d-8a93-bd1d0ba029d9">
+<img width="1128" alt="좋아요 여부 확인" src="https://github.com/OrmiFinal/gluv/assets/92924243/9944467a-a5cc-4e2d-8a93-bd1d0ba029d9">
 </p>
 
-## 총 좋아요수를 확인
+## 게시글의 좋아요 수를 확인
 <p align="center">
-<img width="1118" alt="퐁 좋아요수 여부 화인"src="https://github.com/OrmiFinal/gluv/assets/92924243/53f7710c-762c-4c74-90af-3eb0dfce9698">
+<img width="1118" alt="게시글의 좋아요 수 확인"src="https://github.com/OrmiFinal/gluv/assets/92924243/53f7710c-762c-4c74-90af-3eb0dfce9698">
 </p>
 
 ## 좋아요 신청
@@ -81,7 +75,7 @@
 <img width="1130" alt="좋아요 해제 신청" src="https://github.com/OrmiFinal/gluv/assets/92924243/190bb613-6702-4687-9498-6439291622aa">
 </p>
 
-# 알림
+# Notification
 ## 전체 알림 조회
 <p align="center">
 <img width="1154" alt="전체 알람 조회" src="https://github.com/OrmiFinal/gluv/assets/92924243/8844daa4-7563-4c26-aa63-b2753916e2b8">
@@ -95,20 +89,18 @@
 
 </p>
 
-## 알림의 조회
+## 읽지 않은 알림 조회
 
 <p align="center">
-<img width="1139" alt="알림의 조회" src="https://github.com/OrmiFinal/gluv/assets/92924243/702d3687-72d0-490a-86fc-21f8a08e0b31">
+<img width="1139" alt="읽지 않은 알림 조회" src="https://github.com/OrmiFinal/gluv/assets/92924243/702d3687-72d0-490a-86fc-21f8a08e0b31">
 </p>
 
-## 공지 상항 조회
+# Post
+
+## 공지사항 조회
 <p align="center">
-<img width="1165" alt="공지 상항 조회" src="https://github.com/OrmiFinal/gluv/assets/92924243/74bd53c3-f16c-4155-82ff-c4693f7b467f">
+<img width="1165" alt="공지사항 조회" src="https://github.com/OrmiFinal/gluv/assets/92924243/74bd53c3-f16c-4155-82ff-c4693f7b467f">
 </p>
-
-
-
-# 게시글 생성
 
 
 ## 게시글 생성
@@ -141,7 +133,7 @@
 <img width="1137" alt="인기 게시글 검색" src="https://github.com/OrmiFinal/gluv/assets/92924243/4c4ed9e1-7750-4c9a-bf6d-afe883d57ff4">
 </p>
 
-# 모집글
+# Recruit
 
 ## 모집글 목록 조회
 
@@ -152,10 +144,10 @@
 </p>
 
 
-## 모집글 조회수 증가
+## 모집글 상세 조회
 <p align="center">
 
-<img width="1121" alt="모집글 조회수 증가" src="https://github.com/OrmiFinal/gluv/assets/92924243/4d665d68-6066-4aab-96f3-989eb3e80d48">
+<img width="1121" alt="모집글 상세 조회" src="https://github.com/OrmiFinal/gluv/assets/92924243/4d665d68-6066-4aab-96f3-989eb3e80d48">
 
 
 </p>
@@ -187,7 +179,7 @@
 
 
 
-## 모집글 일부 업데이트 ??? 
+## 모집글 일부 업데이트
 <p align="center">
 <img width="685" alt="모집글 일부 업데이트" src="https://github.com/OrmiFinal/gluv/assets/92924243/14501fdb-a246-451d-a3f4-06ca1a2efe1d"> <br>
 <img width="674" alt="모집글 일부 업데이트 요청 src="https://github.com/OrmiFinal/gluv/assets/92924243/6f6c9d30-e373-4364-b397-3a305e3c22f1"> <br>
@@ -207,7 +199,7 @@
 <img width="661" alt="모임 신청 정보 확인" src="https://github.com/OrmiFinal/gluv/assets/92924243/71e49a60-3f61-4c48-8f99-831a1a96d278">
 </p>
 
-## 모임 신청 
+## 모임 가입 신청 
 <p align="center">
 <img width="687" alt="모임 신청 " src="https://github.com/OrmiFinal/gluv/assets/92924243/de1a8966-25f5-48bc-8a04-7448f704f872"> <br>
 <img width="658" alt="모임 신청  요청" src="https://github.com/OrmiFinal/gluv/assets/92924243/094fe28f-50ef-4eb2-b487-7a27a1735f31"> <br>
@@ -216,7 +208,7 @@
 
 </p>
 
-## 모임 신청 해제
+## 모임 가입 신청 해제
 <p align="center">
 <img width="1116" alt="모임 신청 해제" src="https://github.com/OrmiFinal/gluv/assets/92924243/9b31e5ef-c22e-44a7-afe9-bbccad80321d">
 </p>
@@ -227,9 +219,9 @@
 </p>
 
 
-## 최근 모집글 정렬
+## 최근 모집글
 <p align="center">
-<img width="1151" alt="최근 모집글 정렬" src="https://github.com/OrmiFinal/gluv/assets/92924243/1a36edf9-ffc5-499b-8272-ab6e8c2b48f3">
+<img width="1151" alt="최근 모집글" src="https://github.com/OrmiFinal/gluv/assets/92924243/1a36edf9-ffc5-499b-8272-ab6e8c2b48f3">
 </p>
 
 
@@ -240,15 +232,15 @@
 </p>
 
 
-# 스케줄
-## 스케줄 등록
+# Schedule
+## 스케줄 변경
 <p align="center">
 <img width="673" alt="스케줄 등록" src="https://github.com/OrmiFinal/gluv/assets/92924243/9290bdf8-3021-4b8e-a525-c6d81c79ba81"> <br>
 <img width="435" alt="스케줄 등록 요청" src="https://github.com/OrmiFinal/gluv/assets/92924243/c9399e2e-cfde-4e45-8780-6235bb7653aa"> <br>
 <img width="440" alt="스케줄 등록 요청" src="https://github.com/OrmiFinal/gluv/assets/92924243/76537c42-9764-44ba-82c0-c678bfb422fa"> <br>
 </p>
 
-# 팀
+# Team
 ## 모임 조회
 <p align="center">
 <img width="1132" alt="모임 조회" src="https://github.com/OrmiFinal/gluv/assets/92924243/04108905-aa26-4bcd-8fca-2e5d9f46ec0c">
@@ -259,7 +251,7 @@
 <img width="1127" alt="모임 상세 정보 조회" src="https://github.com/OrmiFinal/gluv/assets/92924243/6c5df47a-6e00-4fbb-8aed-98010e2892a4">
 </p>
 
-## 모임 상세 정보 업데이트 ??? api_v1_teams_update
+## 모임 상세 정보 업데이트
 
 <p align="center">
 <img width="665" alt="모임 상세 정보 업데이트" src="https://github.com/OrmiFinal/gluv/assets/92924243/7c621e3b-3657-45b2-b0b1-d7e31c2c6e6e"> <br>
@@ -267,7 +259,7 @@
 <img width="446" alt="모임 상세 정보 업데이트 요청" src="https://github.com/OrmiFinal/gluv/assets/92924243/d38c9e6c-3b73-4c61-8efe-a3bb67bc68d4"> <br>
 </p>
 
-## 모임 상세 정보 일부 업데이트 ??? api_v1_teams_partial_update
+## 모임 상세 정보 일부 업데이트
 <p align="center">
 <img width="672" alt="모임 상세 정보 일부 업데이트" src="https://github.com/OrmiFinal/gluv/assets/92924243/66bb590f-b765-4721-84a6-c2603e6a0663"> <br>
 <img width="439" alt="모임 상세 정보 일부 업데이트 요청" src="https://github.com/OrmiFinal/gluv/assets/92924243/f7db52aa-6939-404e-a100-383623dfaa7d"> <br>
@@ -290,30 +282,22 @@
 
 </p>
 
-
-## 모임 가입 승인 ??? api_v1_teams_join_partial_update
-<p align="center">
-
-<img width="1117" alt="모임 가입 승인" src="https://github.com/OrmiFinal/gluv/assets/92924243/d15efc5a-00a1-4b1b-bc77-c363930c04e9"> <br>
-
-</p>
-
-## 모임장의 모임 가입 승인 ??? api_v1_teams_join_partial_update
+## 모임 가입 승인(PATCH)
 <p align="center">
 <img width="1141" alt="모임장의 모임 가입 승인" src="https://github.com/OrmiFinal/gluv/assets/92924243/51fa635b-af3d-4908-854f-ea024ae0f401"> <br>
 </p>
 
-## 모임장의 모임 구성원 추방
+## 모임 구성원 추방
 <p align="center">
 <img width="1141" alt="모임장의 모임 구성원 추방" src="https://github.com/OrmiFinal/gluv/assets/92924243/42c27cf8-4a4b-47aa-aa03-e91ff82d70c5">
 </p>
 
-## 모임장의 현재모임의 모임장 삭제 ???
+## 리더 변경
 <p align="center">
 <img width="1142" alt="모임장의 현재모임의 모임장 삭제" src="https://github.com/OrmiFinal/gluv/assets/92924243/3c143d95-0e41-40d4-8282-7a0a1b7262b4">
 </p>
 
-## 모임장의 현재 모임의 모임장 등록 ???
+## 리더 변경(PATCH)
 <p align="center">
 <img width="1128" alt="모임장의 현재 모임의 모임장 등록 " src="https://github.com/OrmiFinal/gluv/assets/92924243/aa9b7d6c-4d60-4abc-b4a0-3c386af24ac2">
 </p>
@@ -323,7 +307,7 @@
 <img width="1140" alt="모임 탈퇴" src="https://github.com/OrmiFinal/gluv/assets/92924243/f304a235-2392-48e0-807b-64fdb56cdc98">
 </p>
 
-## 모임 리스트
+## 모임 구성원 조회
 <p align="center">
 <img width="1124" alt="모임 리스트" src="https://github.com/OrmiFinal/gluv/assets/92924243/34f12711-a35f-4d99-a17c-a867d067a573">
 </p>
@@ -333,30 +317,30 @@
 <img width="1141" alt="자신의 신청 상태 확인" src="https://github.com/OrmiFinal/gluv/assets/92924243/a8960f8f-9ad0-43c7-9fc9-bad2b1537e0a">
 </p>
 
-## 모임가입 신청목록
+## 모임 가입신청 목록
 <p align="center">
 <img width="1141" alt="모임가입 신청목록" src="https://github.com/OrmiFinal/gluv/assets/92924243/a8960f8f-9ad0-43c7-9fc9-bad2b1537e0a">
 </p>
 
-## 해당 유저가 가입한 모임보기
+## 해당 유저가 가입한 모임 반환
 <p align="center">
 <img width="1122" alt="해당 유저가 가입한 모임보기" src="https://github.com/OrmiFinal/gluv/assets/92924243/e570ed0b-34c7-49e7-8d5c-5227b746cc5a">
 </p>
  
-# 유저
+# User
 ## 유저 정보 보기
 
 <p align="center">
 <img width="1122" alt="유저 정보 보기" src="https://github.com/OrmiFinal/gluv/assets/92924243/3752bc17-5d76-4ffd-af5c-808332c3e103">
 </p>
 
-## 유저탈퇴 
+## 유저 탈퇴 
 
 <p align="center">
 <img width="1122" alt="유저탈퇴" src="https://github.com/OrmiFinal/gluv/assets/92924243/844caac2-def0-4e43-b104-4a535ab35959">
 </p>
 
-## 유저생성
+## 유저 로그인
 
 <p align="center">
 <img width="500" alt="유저생성" src="https://github.com/OrmiFinal/gluv/assets/92924243/1ce1724a-4166-488a-9e97-36da7f2de267">'
@@ -371,14 +355,14 @@
 
 </p>
 
-## 유저 정보 수정 ???
+## 유저 정보 수정
 <p align="center">
 <img width="500" alt="유저 정보 수정" src="https://github.com/OrmiFinal/gluv/assets/92924243/ef1d37d0-03e0-4dd5-89e0-76c7ac8512ea">'
 <img width="500" alt="유저 정보 수정 반환" src="https://github.com/OrmiFinal/gluv/assets/92924243/d7e8b11f-5334-408b-8c9f-9cc009a39567">'
 <img width="500" alt="유저 정보 수정 반환" src="https://github.com/OrmiFinal/gluv/assets/92924243/32ab2125-a511-46b1-a6fd-8634d983b0d1">'
 </p>
 
-## 유저 정보 일부 수정 ??? api_v1_users_profile_partial_update
+## 유저 정보 일부 수정
 <p align="center">
 <img width="500" alt="유저 정보 일부 수정" src="https://github.com/OrmiFinal/gluv/assets/92924243/e2b2a237-c161-4bd7-a7e4-6e77288fc7e0">'
 <img width="500" alt="유저 정보 일부 수정 반환" src="https://github.com/OrmiFinal/gluv/assets/92924243/bb9c0eee-d0cd-46b7-add4-89807628dc24">'
