@@ -1,4 +1,4 @@
-# 장고 트리
+# Backend (Django)
 
 ```bash
 ├── books 
@@ -112,12 +112,8 @@
 ├── requirements.txt
 └──  manage.py
 ```
-# 도커 트리
-```
-├── .env.template
-└── docker-compose.yml
-```
-# 리엑트 트리
+
+# Frontend (React)
 ```
 .
 ├── public
