@@ -49,4 +49,4 @@ URL | 설명 | GET | POST | PUT | PATCH | DEL | Auth | Permit
 /likes/is_liked/ | 추천 여부 확인 | ✔️  | ​ |   |   | ✔️  | ​ | 
 /likes/like_count/ | 추천 수 조회 | ✔️  | ​ |   |   |   | ​ |  
 /chatrooms/ | 채팅방 조회 | ✔️​ |   |   |   |   | ✔️​ |  
-/report/ | 신고하기 |   | ​✔️ |   |   |   | ✔️​ |  
+/reports/ | 신고하기 |   | ​✔️ |   |   |   | ✔️​ |  
