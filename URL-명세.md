@@ -38,6 +38,8 @@ URL | 설명 | GET | POST | PUT | PATCH | DEL | Auth | Permit
 /teams/{team_id}/leader/ | 모임 리더 변경 |   |   | ✔️​ |   |   | ✔️​ | ✔️​
 /teams/{team_id}/ | 모임 삭제 |   |   |   |   | ​✔️ | ​✔️ | ✔️​
 /teams/{team_id}/members/ | 구성원 목록 조회 | ✔️​ |   |   |   |   | ✔️​ | ✔️​
+/teams/{team_id}/myappliedteams/ | 참가 신청한 팀 조회 | ✔️​ |   |   |   |   | ✔️​ | ​
+/teams/{team_id}/myteams/ | 소속된 팀 목록 조회 | ✔️​ |   |   |   |   | ✔️​ | ​
 /schedules/{id}/change/ | 일정 변경 |   |   | ​ | ✔️  |   | ✔️​ | ✔️​
 /comments/ | 댓글 작성 |   | ✔️​ |   |   |   | ✔️​ |  
 /comments/{comment_id}/ | 댓글 수정 |   |   | ✔️​ |   |   | ✔️​ | ✔️​
