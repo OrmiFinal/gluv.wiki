@@ -120,6 +120,16 @@
 │   └── vite.svg
 ├── src
 │   ├── API                    api 호출을 위한 스크립트
+│   │   ├── api.js
+│   │   ├── applyRecruit.js
+│   │   ├── comment.js
+│   │   ├── interceptor.js
+│   │   ├── likes.js
+│   │   ├── notification.js
+│   │   ├── post.js
+│   │   ├── recruits.js
+│   │   ├── report.js
+│   │   └── team.js
 │   ├── assets
 │   ├── components
 │   │   ├── Chatting
@@ -134,9 +144,12 @@
 │   │   ├── TeamPage
 │   │   ├── UsersPage
 │   │   ├── react-hook-form-Filed
-│   │   └── ui
+│   │   └── ui                  공통적이게 사용하는 UI
 │   ├── context
-│   ├── hooks
+│   │   ├── AuthContextProvider.jsx
+│   │   ├── BottomMenu.jsx
+│   │   ├── ModelContextProvider.jsx
+│   │   └── OpenModalProvider.jsx
 │   ├── index.css
 │   ├── main.jsx
 │   ├── pages                  main, postlist 등과 같은 페이지
