@@ -43,7 +43,9 @@ URL | 설명 | GET | POST | PUT | PATCH | DEL | Auth | Permit
 /comments/{comment_id}/ | 댓글 수정 |   |   | ✔️​ |   |   | ✔️​ | ✔️​
 /comments/{comment_id}/ | 댓글 삭제 |   |   |   |   | ​✔️ | ​✔️ | ​✔️
 /comments/ | 댓글 목록 조회 | ​✔️ |   |   |   |   |   |  
-/like/ | 추천 등록 |   | ​✔️ |   |   |   | ✔️​ |  
-/unlike/ | 추천 삭제 |   | ​ |   |   | ✔️  | ​✔️ |  
+/likes/like_post/ | 추천 등록 |   | ​✔️ |   |   |   | ✔️​ |  
+/likes/unlike_post/ | 추천 삭제 |   | ​ |   |   | ✔️  | ​✔️ |
+/likes/is_liked/ | 추천 여부 확인 | ✔️  | ​ |   |   | ✔️  | ​ | 
+/likes/like_count/ | 추천 수 조회 | ✔️  | ​ |   |   |   | ​ |  
 /chatrooms/ | 채팅방 조회 | ✔️​ |   |   |   |   | ✔️​ |  
 /report/ | 신고하기 |   | ​✔️ |   |   |   | ✔️​ |  
