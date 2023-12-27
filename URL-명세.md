@@ -42,7 +42,8 @@ URL | 설명 | GET | POST | PUT | PATCH | DEL | Auth | Permit
 /comments/ | 댓글 작성 |   | ✔️​ |   |   |   | ✔️​ |  
 /comments/{comment_id}/ | 댓글 수정 |   |   | ✔️​ |   |   | ✔️​ | ✔️​
 /comments/{comment_id}/ | 댓글 삭제 |   |   |   |   | ​✔️ | ​✔️ | ​✔️
-/comments/ | 댓글 목록 조회 | ​✔️ |   |   |   |   |   |  
+/comments/{id} | 댓글 목록 조회 | ​✔️ |   |   |   |   |   |  
+/comments/ | 댓글 상세 보기 | ​✔️ |   |   |   |   |   |  
 /likes/like_post/ | 추천 등록 |   | ​✔️ |   |   |   | ✔️​ |  
 /likes/unlike_post/ | 추천 삭제 |   | ​ |   |   | ✔️  | ​✔️ |
 /likes/is_liked/ | 추천 여부 확인 | ✔️  | ​ |   |   | ✔️  | ​ | 
