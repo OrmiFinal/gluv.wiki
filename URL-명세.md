@@ -45,5 +45,5 @@ URL | 설명 | GET | POST | PUT | PATCH | DEL | Auth | Permit
 /comments/ | 댓글 목록 조회 | ​✔️ |   |   |   |   |   |  
 /like/ | 추천 등록 |   | ​✔️ |   |   |   | ✔️​ |  
 /unlike/ | 추천 삭제 |   | ​ |   |   | ✔️  | ​✔️ |  
-/chatroom/ | 채팅방 조회 | ✔️​ |   |   |   |   | ✔️​ |  
+/chatrooms/ | 채팅방 조회 | ✔️​ |   |   |   |   | ✔️​ |  
 /report/ | 신고하기 |   | ​✔️ |   |   |   | ✔️​ |  
