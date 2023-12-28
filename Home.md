@@ -22,7 +22,7 @@
 기능 별 API를 완성하고 Swagger를 적용해 만든 API 명세입니다.
 
 ### 실시간 채팅방 WebSocket API 문서
-실시간 채팅방 구현된 WebSocket API를 설명하기 위해 작성한 문서입니다.
+실시간 채팅방의 WebSocket API를 설명하기 위해 작성한 문서입니다.
 
 ### [Folder Tree](https://github.com/OrmiFinal/gluv/wiki/Folder-Tree)
 Backend와 Frontend의 폴더 구조 입니다.
