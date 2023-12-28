@@ -21,7 +21,7 @@
 ### [3차 API 명세(Swagger)](https://github.com/OrmiFinal/gluv/wiki/3%EC%B0%A8-API-%EB%AA%85%EC%84%B8-(Swagger))
 기능 별 API를 완성하고 Swagger를 적용해 만든 API 명세입니다.
 
-### [실시간 채팅방 WebSocket API 문서](https://github.com/OrmiFinal/gluv/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B1%84%ED%8C%85%EB%B0%A9-WebSocket-API-%EB%AC%B8%EC%84%9C)
+### [실시간 채팅방 WebSocket API 문서](https://github.com/OrmiFinal/gluv/wiki/ChatRoom-WebSocket-API-%EB%AC%B8%EC%84%9C)
 실시간 채팅방의 WebSocket API를 설명하기 위해 작성한 문서입니다.
 
 ### [Folder Tree](https://github.com/OrmiFinal/gluv/wiki/Folder-Tree)
